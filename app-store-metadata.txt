@@ -1,0 +1,102 @@
+App Store Connect Metadata — Daily Appreciations
+==================================================
+
+APP NAME (30 char max)
+Daily Appreciations                                          (20 chars)
+
+SUBTITLE (30 char max) — pick one
+Option A: One ritual, two hearts                             (24 chars)
+Option B: A daily ritual for couples                          (27 chars)
+Option C: Appreciation, every day                             (26 chars)
+
+PROMOTIONAL TEXT (170 char max, editable without a new build)
+Every day, write one thing you appreciate about your partner. You'll only see
+theirs once you've sent yours — a small, honest ritual for two.
+
+DESCRIPTION
+Daily Appreciations is a quiet daily ritual for couples.
+
+Each day, you and your partner each write one small thing you appreciated
+about the other. You can only read theirs once you've sent your own — so it's
+never a chore you skip, and never one-sided.
+
+When you've both written for the day, your note arrives like a letter: a small
+envelope opens to reveal what your partner wrote.
+
+— One appreciation a day, from each of you
+— See your partner's note only after you send your own
+— A gentle nudge if you haven't written yet today
+— A running history of everything you've shared with each other
+— No accounts, no passwords — just a code you share with your partner
+
+Daily Appreciations doesn't try to be a full relationship app. It's one small,
+specific habit: noticing something good about your partner, every day, and
+telling them.
+
+KEYWORDS (100 char max, comma-separated, no spaces after commas)
+couples,gratitude,journal,relationship,appreciation,love,daily habit,ritual,partner,notes
+
+CATEGORY
+Primary: Lifestyle
+Secondary: Health & Fitness   (optional — both are defensible; Lifestyle alone is fine)
+
+AGE RATING
+4+ — no objectionable content, no UGC exposed to strangers (private 2-person pairing),
+no gambling, no unrestricted web access.
+
+COPYRIGHT
+© 2026 Ashwini Purohit
+
+PRICING
+Free
+
+SUPPORT URL
+https://acpurohit1.github.io/daily-appreciations-legal/support.html
+
+MARKETING URL (optional — can leave blank)
+(none)
+
+PRIVACY POLICY URL
+https://acpurohit1.github.io/daily-appreciations-legal/privacy.html
+
+--------------------------------------------------------------------
+APP PRIVACY ("Nutrition Label") QUESTIONNAIRE ANSWERS
+--------------------------------------------------------------------
+Data used to track you: None
+
+Data linked to your identity:
+  - Contact Info > Name           → used for App Functionality
+  - User Content > Other User Content (your appreciation text)
+                                   → used for App Functionality
+  - Identifiers > Device ID (push notification token)
+                                   → used for App Functionality
+
+Data not linked to your identity: None
+Data not collected: Location, Financial Info, Health & Fitness, Contacts,
+  Browsing History, Search History, Purchases, Diagnostics, Usage Data,
+  Photos/Videos, Audio Data
+
+(This matches privacy.html — collects Name, Appreciation text, and a push
+token, all solely to run the app's core feature, no third-party analytics/ads.)
+
+--------------------------------------------------------------------
+EXPORT COMPLIANCE
+--------------------------------------------------------------------
+app.json already sets ITSAppUsesNonExemptEncryption: false — when asked "Does
+your app use encryption?" during submission, answer based on this (standard
+HTTPS/TLS only, no proprietary encryption) → usually answer "No" / exempt.
+
+--------------------------------------------------------------------
+SCREENSHOTS NEEDED (still outstanding — requires running the app)
+--------------------------------------------------------------------
+Minimum: iPhone 6.9" display (e.g. iPhone 16 Pro Max simulator) — 3 to 10 images.
+Also provide 6.5" if you want broader device preview coverage (optional now,
+Apple auto-scales from the 6.9" set in many cases, but native captures look best).
+
+Suggested shot list (5-6 shots tells the whole story):
+  1. Home / write mode — "Today's Appreciation" with the note card
+  2. The arrival hero — envelope "has arrived" screen
+  3. The opened letter — partner's appreciation revealed
+  4. Past appreciations feed (From Karan / From me tabs)
+  5. Settings screen (notifications + invite code)
+  6. Onboarding "who are you both" or the invite-code share screen

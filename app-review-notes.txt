@@ -1,0 +1,47 @@
+App Review Notes — Daily Appreciations
+
+WHAT THIS APP DOES
+Daily Appreciations is a private ritual for two partners: each day, both people write
+one short appreciation for the other. You can only read your partner's note once
+you've sent your own. There is no login/password — pairing works via a shareable
+invite code.
+
+HOW TO TEST THE FULL FLOW ON ONE DEVICE
+Because the app is designed for two people, it's built so a single reviewer can test
+both sides without a second device:
+
+1. Launch the app. On the onboarding flow, enter a name for yourself and a name for
+   your "partner" (any names work, e.g. "Alex" and "Sam").
+2. Complete onboarding — this creates a couple and shows an invite code on screen.
+3. Open the app's Settings (gear icon, top right of the home screen) and tap "Log out."
+   This only forgets the couple on this device; no data is deleted.
+4. From the onboarding screen, choose "I have an invite code," enter the same code
+   from step 2, and pick the OTHER name (e.g. "Sam") as yourself.
+5. You are now signed in as the second partner. Write and send an appreciation.
+6. Repeat steps 3–4 to switch back to the first name and send that partner's
+   appreciation too.
+7. Once both sides have sent for the day, opening the app as either partner shows the
+   "arrival" animation (an envelope that opens into the partner's note) — this is the
+   core feature of the app.
+
+NOTES ON PUSH NOTIFICATIONS
+The app sends a push notification when your partner submits their appreciation. This
+requires two separate physical devices to observe end-to-end (a single device/simulator
+can't send a push to itself), so it isn't necessary to test this to evaluate the core
+app experience above. Notification permission is requested via the standard iOS system
+prompt; declining it does not block any other functionality.
+
+DATA / PRIVACY MODEL
+There are no user accounts, emails, or passwords. Pairing is via a shared invite code,
+which functions like a shared secret between two people (similar in spirit to a shared
+link) — this is a deliberate simplicity tradeoff, disclosed in the Privacy Policy.
+
+ACCOUNT / DATA DELETION (Guideline 5.1.1(v))
+Settings offers two distinct actions:
+  - "Log out" only forgets the couple on the current device; the data is preserved so
+    you can sign back in with the invite code.
+  - "Delete my data" permanently deletes the couple and both partners' appreciations
+    from our backend, in-app, with no need to contact support.
+
+CONTACT
+Any questions during review: acpurohit1@gmail.com
